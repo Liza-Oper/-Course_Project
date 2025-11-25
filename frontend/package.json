@@ -1,0 +1,42 @@
+{
+  "name": "clinic-registry-frontend",
+  "version": "1.0.0",
+  "description": "Веб-система регистратуры поликлиники",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "keywords": [
+    "clinic",
+    "registry",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@emotion/react": "^11.11.0",
+    "@emotion/styled": "^11.11.0",
+    "@mui/icons-material": "^5.17.1",
+    "@mui/material": "^5.13.0",
+    "@mui/x-date-pickers": "^5.0.20",
+    "axios": "^1.4.0",
+    "date-fns": "^2.30.0",
+    "jspdf": "^3.0.1",
+    "jspdf-autotable": "^5.0.2",
+    "jwt-decode": "^3.1.2",
+    "pdfmake": "^0.2.19",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-error-boundary": "^5.0.0",
+    "react-router-dom": "^6.11.1",
+    "web-push": "^3.6.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "fontmin": "^2.0.0",
+    "vite": "^6.3.1"
+  }
+}

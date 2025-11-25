@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "docx": "^9.4.1",
+    "lodash": "^4.17.21"
+  }
+}

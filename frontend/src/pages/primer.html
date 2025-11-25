@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>pdfmake + русский текст</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+</head>
+<body>
+  <h1>Создание PDF с русским текстом</h1>
+  <button onclick="generatePDF()">Скачать PDF</button>
+
+  <script>
+    function generatePDF() {
+      const docDefinition = {
+        content: [
+          { text: 'Привет, мир!', fontSize: 18 },
+          { text: 'Это тест PDF-документа с русскими буквами.' }
+        ]
+      };
+
+      pdfMake.createPdf(docDefinition).download('test_russian.pdf');
+    }
+  </script>
+</body>
+</html>

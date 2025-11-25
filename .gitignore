@@ -1,0 +1,30 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Visual Studio / VS
+.vs/
+*.user
+*.suo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+
+# Build / Dist
+dist/
+build/
+frontend/dist/
+
+# DB dumps / backups
+*.sql
+backup.json
+
+# OS
+Thumbs.db
+.DS_Store

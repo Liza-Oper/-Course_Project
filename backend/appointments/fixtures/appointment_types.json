@@ -1,0 +1,57 @@
+[
+    {
+        "model": "appointments.appointmenttype",
+        "pk": 1,
+        "fields": {
+            "name": "Первичный прием",
+            "description": "Первичная консультация врача",
+            "duration_minutes": 40,
+            "color": "#4CAF50",
+            "is_active": true
+        }
+    },
+    {
+        "model": "appointments.appointmenttype",
+        "pk": 2,
+        "fields": {
+            "name": "Повторный прием",
+            "description": "Повторная консультация врача",
+            "duration_minutes": 30,
+            "color": "#2196F3",
+            "is_active": true
+        }
+    },
+    {
+        "model": "appointments.appointmenttype",
+        "pk": 3,
+        "fields": {
+            "name": "Консультация",
+            "description": "Консультация без осмотра",
+            "duration_minutes": 20,
+            "color": "#FF9800",
+            "is_active": true
+        }
+    },
+    {
+        "model": "appointments.appointmenttype",
+        "pk": 4,
+        "fields": {
+            "name": "Процедура",
+            "description": "Медицинская процедура",
+            "duration_minutes": 45,
+            "color": "#E91E63",
+            "is_active": true
+        }
+    },
+    {
+        "model": "appointments.appointmenttype",
+        "pk": 5,
+        "fields": {
+            "name": "Экстренный прием",
+            "description": "Прием в экстренном порядке",
+            "duration_minutes": 60,
+            "color": "#F44336",
+            "is_active": true
+        }
+    }
+] 
